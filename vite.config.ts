@@ -6,6 +6,7 @@ export default defineConfig({
   plugins: [vue()],
   build: {
     target: 'es2022',
+    license: { fileName: 'third-party-licenses.txt' },
     rollupOptions: {
       output: {
         manualChunks(id) {
