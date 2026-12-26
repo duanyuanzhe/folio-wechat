@@ -518,9 +518,9 @@ button svg {
   .workspace {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   }
-  .view-write .inspector,
-  .view-preview .inspector,
-  .view-styles .edit-pane {
+  .workspace.view-write > .inspector,
+  .workspace.view-preview > .inspector,
+  .workspace.view-styles > .edit-pane {
     display: none;
   }
   .view-styles .reader {
